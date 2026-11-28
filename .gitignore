@@ -1,0 +1,21 @@
+# secrets: never commit
+firmware/esp8266/tierguard_esp/secrets.h
+backend/config.py
+
+# runtime data
+backend/*.db
+backend/*.db-journal
+backend/__pycache__/
+__pycache__/
+*.pyc
+
+# STM32CubeIDE build output and workspace files
+**/Debug/
+**/Release/
+.metadata/
+*.launch
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
